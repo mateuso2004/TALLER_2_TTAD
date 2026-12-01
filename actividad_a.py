@@ -43,13 +43,13 @@ def main() -> None:
 
     data = np.asarray(image)
     print(f"Shape: {data.shape}, Dtype: {data.dtype}")
-
+ 
     # 1. ¿Cuál es el color RGB más frecuente en la imagen?
     # Reestructuramos a (num_pixeles, 3) para contar cada tupla [R, G, B] con np.unique
     pixels = data.reshape(-1, 3)
     colors, frequency = np.unique(pixels, axis=0, return_counts=True)
 
-    # Ordenamos los índices de mayor a menor frecuencia con np.argsort(...)[::-1]
+    # Ordenamos los índices de mayor a menor frecuencia 
     index_sorted = np.argsort(frequency)[::-1]
 
     most_frequent_color = colors[index_sorted[0]]

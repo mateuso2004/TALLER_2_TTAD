@@ -25,10 +25,8 @@ def main() -> None:
 
     start = time.time()
 
-    # Generamos 100 matrices aleatorias de tamaño (matrix_size, matrix_size)
+    # Generamos las 100 matrices
     matrices = [np.random.rand(matrix_size, matrix_size) for _ in range(num_matrices)]
-
-    # Total de pares (i, j) con i < j: 100 * 99 / 2 = 4950 multiplicaciones
     total_ops = num_matrices * (num_matrices - 1) // 2
     resultados = []
 
