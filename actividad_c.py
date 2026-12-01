@@ -4,11 +4,11 @@ Ejecución:
     uv run python actividad_c.py
 
 Resultado:
-    Multiplicando matrices: 100%|████████████████████| 4950/4950 [00:03<00:00, 1472.48it/s]
+    Multiplicando matrices: 100%|████████████████████| 4950/4950 [00:04<00:00, 1090.39it/s]
     Matrices generadas: 100 de tamaño 500x500
     Multiplicaciones realizadas (np.dot): 4950
     Shape de cada resultado: (500, 500)
-    Response time: 3.4273 seconds
+    Response time: 4.6002 seconds   
 """
 
 import time
@@ -21,7 +21,7 @@ def main() -> None:
     num_matrices = 100
     matrix_size = 500  
 
-    np.random.seed(42) #fijamos semilla
+    np.random.seed(56) #fijamos semilla
 
     start = time.time()
 
