@@ -4,11 +4,11 @@ Ejecución:
     uv run python actividad_c.py
 
 Resultado:
-    Multiplicando matrices: 100%|████████████████████████████████████████████████████████████████████████████████████████████████| 4950/4950 [00:00<00:00, 75036.61it/s]
-    Matrices generadas: 100 de tamaño 100x100
+    Multiplicando matrices: 100%|████████████████████| 4950/4950 [00:03<00:00, 1472.48it/s]
+    Matrices generadas: 100 de tamaño 500x500
     Multiplicaciones realizadas (np.dot): 4950
-    Shape de cada resultado: (100, 100)
-    Response time: 0.0770 seconds
+    Shape de cada resultado: (500, 500)
+    Response time: 3.4273 seconds
 """
 
 import time
@@ -19,7 +19,7 @@ from tqdm import tqdm
 
 def main() -> None:
     num_matrices = 100
-    matrix_size = 100  # Matrices cuadradas de 100x100
+    matrix_size = 500  
 
     np.random.seed(42) #fijamos semilla
 
@@ -39,7 +39,7 @@ def main() -> None:
 
     elapsed = time.time() - start
 
-    print(f"\nMatrices generadas: {num_matrices} de tamaño {matrix_size}x{matrix_size}")
+    print(f"\nMatrices generadas: {num_matrices} de tamañ   o {matrix_size}x{matrix_size}")
     print(f"Multiplicaciones realizadas (np.dot): {len(resultados)}")
     print(f"Shape de cada resultado: {resultados[0].shape}")
     print(f"Response time: {elapsed:.4f} seconds")
